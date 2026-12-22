@@ -22,4 +22,4 @@ Android 8.0 or above.
 
 ---
 
-Developed by **Prakhar Rathour** — Instagram [@whowas.me](https://www.instagram.com/whowas.me/) · GitHub [@AgentPrakhar](https://github.com/AgentPrakhar)
+Developed by **Prakhar Rathour** —· GitHub [@AgentPrakhar](https://github.com/AgentPrakhar)
